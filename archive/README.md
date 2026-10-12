@@ -70,4 +70,4 @@ Every article, newest first, in the era it was published in. Publication date is
 | 2024-07-16 | [Baltimore Key Bridge Collapse: What the Francis Scott Key Disaster Means for Cross-Border Trucking](godaddy-era/blogs/2024-07-16-baltimore-key-bridge-collapse-2024.md) | Industry |
 | 2024-07-09 | [Mid-2024 Freight Update: Where the Recession Is Hurting Canadian Carriers Most](godaddy-era/blogs/2024-07-09-mid-2024-freight-recession-canadian-update.md) | Industry |
 
-%s
+Dates in the catalogue are the publication dates recorded on the articles. The filing dates in git are later and say so.
