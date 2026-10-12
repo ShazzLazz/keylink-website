@@ -13,7 +13,7 @@ The case, the redirect map and the decision log are under docs/.
     site/                 the published site
     docs/                 decision log, redirect map, launch record
     engineering/research/ brand extraction, competitor review, build brief, audit
-    archive/              the platform record, added after launch
+    archive/              the platform record, filed in the launch week
 
 ## Rules
 
