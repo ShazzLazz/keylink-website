@@ -15,7 +15,7 @@ Site code, redirects, deploy configuration, the April quality audit. Everything 
 
 ## What stays behind
 
-Marketing. KeylinkTransportLtd/keylinktransport.com keeps the brand, campaigns, print, search, leads and articles. That repository is the outbound record and it is not replaced by this one.
+Marketing. KeylinkTransportLtd/keylink-marketing keeps the brand, campaigns, print, search, leads and articles. That repository is the outbound record and it is not replaced by this one.
 
 ## The archive
 
